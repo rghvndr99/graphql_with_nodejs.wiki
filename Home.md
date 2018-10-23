@@ -47,11 +47,10 @@ Note: Please check (Mutations and Input Types | GraphQL.js Tutorial ) for more i
 
    * Front-end side:  
      step1: URL for network request. (http://localhostportNo/graphql)  
-   ![url](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/URL.PNG)  
-
+   ![url](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/URL.PNG) 
     Step2: make the network request.  
+![update user](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/updateuser.PNG)  
 
-![update user](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/updateuser.PNG)
      *  Server side:  
       Step1: http://localhostportNo/graphql will receive a post request with the query as updateuser  
       Step2: resolver will execute the corresponding function that is getUpdatedUser(obj).  
