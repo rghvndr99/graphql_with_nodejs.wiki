@@ -3,15 +3,15 @@ The context of this page is to demonstrate the integration of graphql with nodej
 
  1. Dependency:
 
-    To start with graphql, following dependency needs to be installed.
+    To start with graphql, following dependency needs to be installed.  
 
-dependency
+![dependency](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/dependency.PNG)
 
  
 
  1. Add graphql with nodejs:
 
-    configuration
+    ![configuration](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/configuration.PNG)
 
    First, the endpoint is decided that is http://localhost:portNo/graphql.  While network request, we use the same endpoint in the front end.
 
@@ -21,21 +21,15 @@ dependency
 
      It is a JSON object contains the mapping of API names and corresponding action/function that should be get executed.
 
-   
+   ![resolver](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/resolver.PNG)
 
-   resolver
-
-   *  schema
-
-     It is a structure that defines input and expected output format.
-
-   schema img
+   * schema  
+     It is a structure that defines input and expected output format. 
+   ![schema img](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/schema.PNG)
 
  
 
-As an image, we can define a type user which has certain properties and its type. Now as an example, if the request is to delete a user (deleteuser), then the input will be _id of type string and is mandatory (! symbol is for the required field). Now the output of this function will be an array of objects having all the props of the user.
-
- 
+As an image, we can define a type user which has certain properties and its type. Now as an example, if the request is to delete a user (deleteuser), then the input will be _id of type string and is mandatory (! symbol is for the required field). Now the output of this function will be an array of objects having all the props of the user. 
 
  
 
@@ -45,30 +39,22 @@ Note: Please check (Mutations and Input Types | GraphQL.js Tutorial ) for more i
 
     it is used to access graphql through its user interface. If http://localhost:portNo/graphql has been hit, it will open a UI as shown below. Here real time query can be tested.
 
-graphql-ui
+![graphqlUI](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/graphql-UI.PNG)
 
 1.  How it works
 
    To demonstrate functionality, we will take an example of updateuser function.
 
-   *  Front-end side:
+   * Front-end side:  
+     step1: URL for network request. (http://localhostportNo/graphql)  
+   ![url](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/URL.PNG)  
 
-     step1: URL for network request. (http://localhostportNo/graphql) 
+    Step2: make the network request.  
 
-   url
+![update user](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/updateuser.PNG)
+     *  Server side:  
+      Step1: http://localhostportNo/graphql will receive a post request with the query as updateuser  
+      Step2: resolver will execute the corresponding function that is getUpdatedUser(obj).  
 
- 
-
-    Step2: make the network request.
-
-update user
-
-     *  Server side:
-
-      Step1: http://localhostportNo/graphql will receive a post request with the query as updateuser
-
-      Step2: resolver will execute the corresponding function that is getUpdatedUser(obj).
-
-       updateuserdatabase
-
+      ![ updateuserdatabase](https://github.com/rghvndr99/graphql_with_nodejs/blob/master/code-snippet/getUpdateUserWithoutDataBase.PNG)  
   Step3: getUpdatedUser(obj) will return updated data which will be captured and rendered on the front end.
